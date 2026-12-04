@@ -46,7 +46,7 @@
     "react-ga4": "^2.1.0",
     "react-hook-form": "^7.71.2",
     "react-leaflet": "^5.0.0",
-    "react-router-dom": "^7.13.1",
+    "react-router-dom": "^7.18.7",
     "react-slick": "^0.31.0",
     "react-toastify": "^11.0.5",
     "slick-carousel": "^1.8.1",
